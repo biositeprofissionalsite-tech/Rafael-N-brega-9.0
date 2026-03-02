@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAFAEL | PRIVATE BROKERAGE - SUDOESTE 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@100;300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C5A059;
+            --gold-light: #F9E6B3;
+            --dark: #050505;
+            --bg-card: rgba(20, 20, 20, 0.9);
+            --white: #ffffff;
+            --gray: #A0A0A0;
+            --font-title: 'Cinzel', serif;
+            --font-main: 'Montserrat', sans-serif;
+            --transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--dark); color: var(--white); font-family: var(--font-main); overflow-x: hidden; }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle, #1a1a1a 0%, #000 100%);
+            border-bottom: 1px solid var(--gold);
+        }
+
+        header h1 { font-family: var(--font-title); font-size: clamp(2.5rem, 8vw, 5rem); color: var(--gold); letter-spacing: 12px; text-transform: uppercase; }
+        header p { font-weight: 100; text-transform: uppercase; letter-spacing: 6px; font-size: 0.9rem; color: var(--gold-light); margin-top: 15px; }
+
+        .portfolio { padding: 80px 20px; max-width: 1400px; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 40px; }
+
+        /* Card com Slideshow */
+        .card {
+            background: var(--bg-card);
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            overflow: hidden;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover { transform: translateY(-10px); border-color: var(--gold); box-shadow: 0 20px 40px rgba(0,0,0,0.8); }
+
+        .slider { position: relative; width: 100%; height: 320px; overflow: hidden; }
+        .slider img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            filter: contrast(1.1) brightness(0.9);
+        }
+        .slider img.active { opacity: 1; }
+
+        .card-content { padding: 35px; flex-grow: 1; }
+        .card-tag { color: var(--gold); font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 600; }
+        .card-title { font-family: var(--font-title); font-size: 1.8rem; margin: 10px 0; color: var(--white); }
+        .card-description { color: var(--gray); font-size: 0.95rem; font-weight: 300; line-height: 1.6; margin-bottom: 25px; }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: var(--transition);
+            margin-bottom: 12px;
+        }
+        .btn-gold { background-color: var(--gold); color: var(--dark); }
+        .btn-gold:hover { background-color: var(--white); }
+        .btn-outline { border: 1px solid var(--gold); color: var(--gold); }
+        .btn-outline:hover { background-color: var(--gold); color: var(--dark); }
+
+        footer { text-align: center; padding: 50px; border-top: 1px solid #1a1a1a; color: var(--gray); font-size: 0.8rem; letter-spacing: 2px; }
+
+        @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>RAFAEL</h1>
+        <p>Private Brokerage Sudoeste</p>
+    </header>
+
+    <section class="portfolio">
+        <div class="grid">
+            
+            <div class="card">
+                <div class="slider">
+                    <img src="https://images.unsplash.com/photo-1600607687940-477a4a400c43?auto=format&fit=crop&w=800" class="active">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6f3ea?auto=format&fit=crop&w=800">
+                    <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Sudoeste Prime</span>
+                    <h3 class="card-title">Residencial Diamante</h3>
+                    <p class="card-description">O ápice do alto padrão Emplavi. Até 5 suítes com acabamentos nobres e tecnologia de última geração.</p>
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" target="_blank" class="btn btn-gold">Baixar Dossiê</a>
+                    <a href="https://wa.me/5561985309658" target="_blank" class="btn btn-outline">Atendimento VIP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="slider">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800" class="active">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0bb2a6c3e?auto=format&fit=crop&w=800">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Sudoeste Luxo</span>
+                    <h3 class="card-title">Residencial Esmeralda</h3>
+                    <p class="card-description">Exclusividade e sofisticação em 4 suítes monumentais. Onde o conforto encontra o prestígio.</p>
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" target="_blank" class="btn btn-gold">Baixar Dossiê</a>
+                    <a href="https://wa.me/5561985309658" target="_blank" class="btn btn-outline">Atendimento VIP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="slider">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800" class="active">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800">
+                    <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Sudoeste Premium</span>
+                    <h3 class="card-title">Residencial Rubi</h3>
+                    <p class="card-description">O endereço definitivo no Sudoeste. 4 suítes projetadas para oferecer uma experiência de vida inigualável.</p>
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" target="_blank" class="btn btn-gold">Baixar Dossiê</a>
+                    <a href="https://wa.me/5561985309658" target="_blank" class="btn btn-outline">Atendimento VIP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="slider">
+                    <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800" class="active">
+                    <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800">
+                    <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Sudoeste Elegance</span>
+                    <h3 class="card-title">Residencial Topázio</h3>
+                    <p class="card-description">Harmonia e elegância em 3 suítes amplas. Localização privilegiada com vistas deslumbrantes.</p>
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" target="_blank" class="btn btn-gold">Baixar Dossiê</a>
+                    <a href="https://wa.me/5561985309658" target="_blank" class="btn btn-outline">Atendimento VIP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="slider">
+                    <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800" class="active">
+                    <img src="https://images.unsplash.com/photo-1499916078039-922301b0eb9b?auto=format&fit=crop&w=800">
+                    <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Sudoeste Prestige</span>
+                    <h3 class="card-title">Residencial Ametista</h3>
+                    <p class="card-description">Design moderno em 2 quartos. A escolha inteligente para quem não abre mão do luxo no Sudoeste.</p>
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" target="_blank" class="btn btn-gold">Baixar Dossiê</a>
+                    <a href="https://wa.me/5561985309658" target="_blank" class="btn btn-outline">Atendimento VIP</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Rafael Private Broker | Sudoeste Brasília. Todos os direitos reservados.
+    </footer>
+
+    <script>
+        // Sistema de Slideshow Automático
+        function startSlideshows() {
+            const sliders = document.querySelectorAll('.slider');
+            sliders.forEach(slider => {
+                const images = slider.querySelectorAll('img');
+                let current = 0;
+                setInterval(() => {
+                    images[current].classList.remove('active');
+                    current = (current + 1) % images.length;
+                    images[current].classList.add('active');
+                }, 4000); // Troca a cada 4 segundos
+            });
+        }
+        window.onload = startSlideshows;
+    </script>
+</body>
+</html>
